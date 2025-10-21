@@ -35,4 +35,7 @@ _Курсив_
 
 [Текст ссылки](https://gitflic.ru/project/komaru286/lockof)
 
-[Внутреняя ссылка](/lockof/README.md)
+[Внутреняя ссылка](../README.md)
+
+Изображение:
+![Фотка](../../../Svinobaza/imgs/Bg.png)
