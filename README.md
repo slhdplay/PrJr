@@ -80,8 +80,45 @@
 
 [Загрузить и установить Virtual Box](https://www.oracle.com/virtualization/virtualbox/)
 
+
+[Создание виртуальной машины в Virtual Box 7.0 для установки Альт Образование](https://rutube.ru/video/9f1c18dafa34d0c525bbca95d4002863/)
+
+[Установка Альт Образование 10 без UEFI](https://rutube.ru/video/8e0549a3a10f8881efb4260c77f4973b/)
+
 [Загрузить Альт Образование 11](https://download.basealt.ru/pub/distributions/ALTLinux/p11/images/education/x86_64/alt-education-11.0-x86_64.iso)
 
+После установки Альт Образование 11 необходимо выполнить:
+
+Обновление ОС:
+
+Открыть Терминал (консоль) по **Ctrl+Alt+T**
+
+Войти в консоль как root
+```shell
+su-
+```
+
+```shell
+epm ei --auto && epm full-upgrade -y
+```
+
+перезагрузить
+
+потом:
+
+```shell
+epmi --auto newt52 lshw yt-dlp btop htop nvtop apt-repo apt-https NetworkManager-tui eget wget fd git ncdu micro xclip xsel mc tree glxgears glmark2 neofetch fastfetch whois curl inxi net-tools arp-scan aria2 alterator-grub sysctl-conf-userns
+```
+
+Проверить систему Альт Образование 11
+
+```shell
+fastfetch
+```
+
+```shell
+inxi -F
+```
 
 ### Настройки VSCode
 
