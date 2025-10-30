@@ -10,15 +10,13 @@
 - [Обеспечение качества функционирования компьютерных систем](/content/Ensuring_quality_computer_systems_functioning/README.md)
 - [Поддержка и тестирование программных модулей](/content/SupportAndtesting_of_software_modules/README.md)
 
-```markdown
-> Со студентами составить навигацию по этому репозиторию средствами Markdown!
-```
+[Минимальные технические требования для места разработчика](https://gitflic.ru/project/rurewa/cpp/file?branch=master)
 
 Минимальные требования к студентам
 
-1. Персональный компьютер и аудиогарнитура
+1. Персональный компьютер и аудиогарнитура. [Минимальные требования](https://gitflic.ru/project/rurewa/cpp/file?branch=master)
 1. **Git** (Git-Bash) [Git-Bash](https://git-scm.com/)
-1. Регистрация в Яндекса или VK
+1. Регистрация в [Яндекс](https://ya.ru/) или [VK](https://vk.com/)
 1. Сервис [gitflic.ru](gitflic.ru) и [Github](github.com)
 1. Создать публичный репозиторий на [gitflic.ru](gitflic.ru)
 1. **Dia** [Dia](https://ru.wikipedia.org/wiki/Dia)
@@ -87,13 +85,13 @@
 
 [Загрузить Альт Образование 11](https://download.basealt.ru/pub/distributions/ALTLinux/p11/images/education/x86_64/alt-education-11.0-x86_64.iso)
 
-После установки Альт Образование 11 необходимо выполнить:
+После установки **Альт Образование 11** необходимо выполнить:
 
-Обновление ОС:
+**Обновление ОС:**
 
-Открыть Терминал (консоль) по **Ctrl+Alt+T**
+Открыть **Терминал** (консоль) по **Ctrl+Alt+T**
 
-Войти в консоль как root
+Войти в консоль как **root**
 ```shell
 su-
 ```
@@ -143,9 +141,10 @@ inxi -F
 
 1. "Слепая печать" на стандартной клавиатуре
     - [Онлайн-клавиатурный тренажер](https://stamina-online.com/ru/)
+1. Эффективная работа с текстом
 1. Технический английский
-1. Быть подписанным на тематические группы в Телеграм
-1. Markdown
+1. Читать тематические группы в Телеграм
+1. Git+Markdown
 
 ### Git
 
@@ -155,6 +154,8 @@ inxi -F
 ```shell
 git --version
 ```
+
+**Представиться системе Git (выполняется однократно, перед 1-м коммитом)**
 
 Команды представления системе Git
 
@@ -173,8 +174,10 @@ git config --global user.email "rurewa@mail.ru"
 #### 2. Клонировать удалённый репозиторий на свой компьютер
 
 ```shell
-git clone https://gitflic.ru/project/kizdano/1234.git
+git clone https://gitflic.ru/project/rurewa/mfua
 ```
+
+> этой командой будет склонирован на ваш компьютер мой репозиторий.
 
 #### 3. Открыть папку склонированного репозитория
 
@@ -217,7 +220,7 @@ git push -u origin master
 
 #### 10. Проверить изменения на сайте удалённого репозитория
 
-Перейти на сайт репозитория и обновить страницу в браузере **Ctrl-R** либо **F5**
+Перейти на сайт проверяемого репозитория и обновить страницу в браузере **Ctrl-R** либо **F5**
 
 #### 11. Получить изменения из удалённого репозитория
 
@@ -388,6 +391,10 @@ micro main.cpp
 
 [Tree](https://github.com/chocolatey/choco/releases?ysclid=mh035mg6en297039295)
 
+```powershell
+choco install tree
+```
+
 #### Работа с git-ветками
 
 Показать локальные ветки
@@ -454,3 +461,5 @@ micro main.cpp
 1. Обычно небольшие по объёму файлы,  < 40 mb.
 1. Изображения, документы, mp3, видео
 1. Все файлы с именами латинскими буквами без пробелов
+
+[Мои заметки по базовой работе с Git](https://gitflic.ru/project/rurewa/education/blob?file=content%2FGit%2FREADME.md&branch=master&mode=markdown)
