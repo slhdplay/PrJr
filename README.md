@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Конспект занятий
 
 ## Навигация по проекту
@@ -23,7 +22,7 @@
 1. **Dia** [Dia](https://ru.wikipedia.org/wiki/Dia)
 1. **VSCode** [VSCode](https://code.visualstudio.com/)
 1. **Termux** (для Андроид) [Termux](https://termux.dev/en/)
-1. Компилятор **gcc** (Для Windows MinGW) [MinGW](https://www.mingw-w64.org/downloads/)
+1. Компилятор **gcc** (Для Windows MSYS2) [MSYS2](https://www.msys2.org/)
 1. **WSL 2.0** - установить Ubuntu - для БД [WSL 2.0](https://gitflic.ru/project/rurewa/education/blob?file=content%2FProgramming%2Fwsl2.md&commit=f9dc07eb6d93862b751d82c6806a1f860043b785&mode=markdown)
 1. Docker - [Загрузить и установить Docker-Desktop](https://www.docker.com/products/docker-desktop/)
 1. **Virtual Box** - для установки **Alt Образование 11** - для контроллера домена (групповые политики)
@@ -256,10 +255,15 @@ git status
 git status
 ```
 
-Показать сравнение до и после изменения файлов (до git add)
-```shell
-git diff
-```
+Показать сравнение изменения файлов до и после (до git add)
+
+```git diff```
+
+сравнение до ```git commit - m```
+
+```git diff --staged```
+
+> чтобы выйти из списка коммитов, выполните **Q**
 
 > Выйти из режима сравнения, выполните **Q**
 
@@ -294,7 +298,7 @@ git commit -a
 git restore --staged README.md
 ```
 
-#### 8. Закоммитить
+#### 8. Закоммитить (зафиксировать)
 
 ```shell
 git commit -m "Some message"
@@ -328,7 +332,9 @@ git pull && git push
 git push -u origin master
 ```
 
-где master - имя нужной ветки. Вместо master может быть main
+`-u` создаёт новую ветку, если таковая не существует
+
+где **master** - имя нужной ветки. Вместо **master** может быть **main**
 
 #### 10. Проверить изменения на сайте удалённого репозитория
 
@@ -359,6 +365,12 @@ git log -p -3
 ```
 покажет 3 последних коммита
 
+Показать краткую информацию о коммитах
+
+```git log --stat```
+
+> чтобы выйти из списка коммитов, выполните **Q**
+
 Показать последний коммит кратко
 
 ```git log --stat -1```
@@ -368,12 +380,6 @@ git log -p -3
 показать несколько последних коммитов -2, -3 etc.
 
 ```git log --stat -2```
-
-> чтобы выйти из списка коммитов, выполните **Q**
-
-Показать кратую информацию о коммитах
-
-```git log --stat```
 
 > чтобы выйти из списка коммитов, выполните **Q**
 
@@ -390,24 +396,12 @@ git log -p -3
 git checkout 94120de
 ```
 
-```git reset``` - вернуть проект к предыдущему состоянию
-
 Вернуться на последний коммит
 ```shell
 git checkout master
 ```
 
 или вместо **master** укажите **main**
-
-Сравнения коммитов
-
-```git diff```
-
-сравнение до ```git commit - m```
-
-```git diff --staged```
-
-> чтобы выйти из списка коммитов, выполните **Q**
 
 Показать настройки текущего (локального) git-репозитория
 
@@ -422,18 +416,18 @@ git checkout master
 
 ### Работа с git-ветками
 
-Показать все ветки
+Показать локальные ветки
 ```shell
 git branch
 ```
 
-или
+или показать все ветки (в т.ч. удалённые)
 
 ```shell
 git branch --all
 ```
 
-Создать новую ветку
+Создать новую локальную ветку
 ```shell
 git branch test
 ```
@@ -463,7 +457,38 @@ git push --set-upstream origin test
 
 где `test` -  имя отправляемой ветки
 
-#### Основные команды bash (командная строка, консоль)
+Удалить удалённую ветку
+```shell
+git push origin --delete test
+```
+
+Удалить локальную ветку
+```shell
+git branch -d test
+```
+
+#### Слияние веток
+
+Ветку **anybranch** слить с **master**
+
+Переходим в ветку master
+```shell
+git switch master
+```
+
+ и выполняем слияние 2-х веток в одну
+
+```shell
+git merge anybranch
+```
+
+#### Файл .gitignore
+
+"Чёрный список" файлов, которые не нужно сохранять в проекте. Обычно это фременные файлы.
+
+[A collection of .gitignore templates](https://github.com/github/gitignore)
+
+### Основные команды bash (командная строка, консоль)
 
 **Bash** - командный интерпретатор и скриптовый язык программирования
 
@@ -626,122 +651,3 @@ choco install tree
 1. Все файлы с именами латинскими буквами без пробелов
 
 [Мои заметки по базовой работе с Git](https://gitflic.ru/project/rurewa/education/blob?file=content%2FGit%2FREADME.md&branch=master&mode=markdown)
-=======
-# obs_working_elenen
-
-***
-##  С чего начать?
-Для того, чтобы облегчить знакомство с сервисом GitFlic и первые шаги в нём, мы подготовили несколько рекомендаций.  
-Уже опытный пользователь? Отредактируйте данный **README** файл по своему усмотрению.  
-Не знаете что добавить в него? Перейдите в раздел `"Что должен содержать README файл"`, в котором описаны ключевые компоненты хорошего README файла. 
-
-## Добавьте свои файлы
-Если вы решили начать разработку проекта с создания репозитория в нашем сервисе, тогда клонируйте себе данный репозиторий следующим образом:
-
-
-```
-git clone https://gitflic.ru/project/noannby/obs_working_elenen.git
-cd obs_working_elenen
-**добавьте первые файлы вашего проекта**
-git add .
-git commit -m "Первый коммит"
-git push -u origin master
-```
-
-Уже что-то делали в проекте? В таком случае инициализируйте гит-репозиторий в корне проекта и добавьте текущий репозиторий как удалённый репозиторий:
-
-```
-cd existing_folder
-git init
-git remote add origin https://gitflic.ru/project/noannby/obs_working_elenen.git
-git clone
-**добавьте новые файлы**
-git add .
-git commit -m "Новый коммит"
-git push -u origin master
-```
-***
-
-
-# Что должен содержать README файл
-
-
-Прежде всего, стоит понимать, что `README.md` — это краткая документация. Это первое, что видит человек, который открывает репозиторий. Поэтому здесь важно дать достаточно информации о проекте и рассказать, что он из себя представляет.
-Ключевая информация, которую должен содержать README файл:
-
-## Название и описание
-Название проекта должно быть простым и понятным (чаще всего это одно слово).
-Описание должно описывать основные функции проекта, включая его особенности и назначение. 
-Если у вашего проекта есть альтернативные проекты, то в описании можно перечислить ключевые отличия, которые выделяют ваш проект на фоне всех остальных.
-
-## Установка и настройка
-Также в `README` файле рекомендуется перечислить необходимые инструкции для установки, 
-будь то использование пакетных менеджеров (например, `Homebrew` на MacOS или `apt` на Linux), 
-зависимости, которые могут понадобиться в ходе использования, а также шаги по их настройке.
-
-## Совместная разработка
-Можно добавить информацию о том, как принять участие в разработке вашего проекта, как стать непосредственным участником, правила оформления pull-requests и т.д.
-
-## Контакты
-Ссылки на внешние ресурсы, такие как документация, блог, страница проекта в социальных сетях, сообщество проекта и т.д.
-
-## Статус проекта
-В данном разделе рекомендуется указывать, на какой стадии находится проект, активно разрабатывается или находится в стадии застоя.
-Если же проект готов и во всю используется, можно указывать актуальную версию, а также последние изменения, которые были сделаны с момента предыдущего релиза.
-
-***
-
-# Полезные ссылки
-
-***
-
-## Работа с проектом
-
-- [ ] [Как создать проект](https://docs.gitflic.ru/project/project_create)
-- [ ] [Как импортировать проект](https://docs.gitflic.ru/project/import_base)
-- [ ] [Запросы на слияние](https://docs.gitflic.ru/project/merge_request)
-- [ ] [Зеркалирование проекта](https://docs.gitflic.ru/project/mirror)
-- [ ] [Импортировать проект с GitLab](https://docs.gitflic.ru/project/import)
-
-## Команды
-- [ ] [Создание команды](https://docs.gitflic.ru/team/create)
-- [ ] [Обзор команды](https://docs.gitflic.ru/team/view)
-- [ ] [Настройка команды](https://docs.gitflic.ru/team/settings)
-
-## Реестр пакетов
-- [ ] [Реестр пакетов](https://docs.gitflic.ru/registry/package)
-- [ ] [PyPi](https://docs.gitflic.ru/registry/pypi_registry)
-- [ ] [Generic](https://docs.gitflic.ru/registry/generic_registry)
-- [ ] [Maven](https://docs.gitflic.ru/registry/maven_registry)
-- [ ] [Docker](https://docs.gitflic.ru/registry/docker)
-
-## Компании
-- [ ] [Создание компании](https://docs.gitflic.ru/company/create)
-- [ ] [Обзор компании](https://docs.gitflic.ru/company/view)
-- [ ] [Тарифы и оплата](https://docs.gitflic.ru/company/price)
-- [ ] [Запуск агента компании](https://docs.gitflic.ru/company/saas_runner_setup)
-
-## CI/CD
-- [ ] [Что такое GitFlic CI/CD](https://docs.gitflic.ru/cicd/introduction)
-- [ ] [Задача (Job)](https://docs.gitflic.ru/cicd/job)
-- [ ] [Конвейер (pipeline)](https://docs.gitflic.ru/cicd/pipeline)
-- [ ] [Агенты](https://docs.gitflic.ru/cicd/agent)
-- [ ] [Справочник для .yaml файла](https://docs.gitflic.ru/cicd/gitflic-ci-yaml)
-
-## API
-- [ ] [Введение в GitFlic API](https://docs.gitflic.ru/api/intro)
-- [ ] [Методы для администратора](https://docs.gitflic.ru/api/admin)
-- [ ] [Получение access токена](https://docs.gitflic.ru/api/access-token)
-
-
-## Панель администратора
-- [ ] [Панель администратора](https://docs.gitflic.ru/admin_panel/intro)
-- [ ] [Панель управления](https://docs.gitflic.ru/admin_panel/dashboard)
-- [ ] [Настройка LDAP](https://docs.gitflic.ru/admin_panel/ldap)
-- [ ] [Ключевые настройки](https://docs.gitflic.ru/admin_panel/settings)
-
-## Общая информация
-- [ ] [Глоссарий](https://docs.gitflic.ru/common/gloss)
-- [ ] [Права доступа ролей](https://docs.gitflic.ru/common/manage_roles)
-- [ ] [Вебхуки](https://docs.gitflic.ru/common/webhook)
->>>>>>> 416a824dab5009c3c16d22c5844a7e57650251be
