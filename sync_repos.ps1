@@ -1,4 +1,4 @@
-# Пути к репозиториям
+﻿# Пути к репозиториям
 $SourceRepo = Join-Path $env:USERPROFILE "mfua_git"
 $TargetRepo = Join-Path $env:USERPROFILE "obs_working_elenen"
 $LogFile = Join-Path $PSScriptRoot "repo_sync.log"
